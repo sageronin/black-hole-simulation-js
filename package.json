@@ -1,0 +1,9 @@
+{
+  "name": "black-hole-simulation-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A realistic WebGL2 black hole simulation written in JavaScript.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

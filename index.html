@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Black Hole Simulation</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="3D black hole simulation"></canvas>
+
+    <div class="hud">
+      <div class="hud__eyebrow">JavaScript / WebGL2</div>
+      <h1>Relativistic Black Hole</h1>
+      <p>
+        A shader-driven simulation with gravitational lensing, a turbulent
+        accretion disk, Doppler beaming, and a photon ring.
+      </p>
+      <div class="hud__controls">
+        <span>Drag to orbit</span>
+        <span>Scroll to zoom</span>
+        <span>Wait to resume auto orbit</span>
+      </div>
+      <div id="status" class="hud__status" role="status" aria-live="polite"></div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
